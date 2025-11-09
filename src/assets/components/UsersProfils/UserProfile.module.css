@@ -1,0 +1,94 @@
+/* Container centers the card */
+.wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #f5f7fa;
+}
+
+/* Green card like in screenshot */
+.card {
+  width: 360px;
+  background: #c7f3b8;            /* light green */
+  border-radius: 12px;
+  padding: 28px 24px 22px;
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.06), 0 12px 28px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+/* Avatar */
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+  margin-bottom: 6px;
+}
+
+/* Name */
+.name {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+/* Field rows */
+.field {
+  margin: 6px 0;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+.label {
+  opacity: 0.8;
+}
+
+/* Links for email/phone */
+.link {
+  color: #0b5fff;
+  text-decoration: none;
+}
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Button */
+.button {
+  margin-top: 18px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #111827;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.08);
+  transition: transform 0.04s ease, opacity 0.2s ease;
+}
+.button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+.button:not(:disabled):active {
+  transform: translateY(1px);
+}
+
+/* States */
+.muted {
+  color: #4b5563;
+}
+.error {
+  color: #b42318;
+  background: #fee4e2;
+  border: 1px solid #fda29b;
+  padding: 8px 10px;
+  border-radius: 8px;
+  width: 100%;
+}
